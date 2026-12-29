@@ -33,5 +33,12 @@
     "posicion": 0,
     "video": "cordoba-20261229210001.mp4",
     "actualizado": "2026-12-29T20:58:48.125Z"
+  },
+  "santa-fe": {
+    "nombre": "Santa Fe",
+    "giro": 0,
+    "posicion": 90,
+    "video": "santa-fe-20261229210029.mp4",
+    "actualizado": "2026-12-29T21:00:29.255Z"
   }
 }
