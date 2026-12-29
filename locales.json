@@ -12,5 +12,12 @@
     "video": "vera-20261229135544.mp4",
     "actualizado": "2026-12-29T13:55:44.784Z",
     "posicion": 90
+  },
+  "san-lorenzo": {
+    "nombre": "San Lorenzo",
+    "giro": 0,
+    "posicion": 0,
+    "video": "san-lorenzo-20261229204522.mp4",
+    "actualizado": "2026-12-29T20:45:22.144Z"
   }
 }
