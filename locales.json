@@ -8,8 +8,9 @@
   },
   "vera": {
     "nombre": "Vera",
-    "giro": 90,
-    "video": "vera-20261229114259.mp4",
-    "actualizado": "2026-12-29T11:42:59.639Z"
+    "giro": 0,
+    "video": "vera-20261229124054.mp4",
+    "actualizado": "2026-12-29T12:40:54.809Z",
+    "posicion": 90
   }
 }
